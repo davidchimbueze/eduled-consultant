@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Inter, Playfair_Display } from "next/font/google";
 import "./globals.css";
 
@@ -14,10 +14,20 @@ const playfair = Playfair_Display({
   weight: ["600", "700"],
 });
 
+export const viewport: Viewport = {
+  themeColor: "#0F172A",
+};
+
 export const metadata: Metadata = {
   title: "Eduled Consultant — Educational Strategy & Advisory",
   description:
     "Helping primary and secondary schools implement custom LET curricula, 21st-century teacher facilitation, and practical student career & entrepreneurship labs.",
+  applicationName: "Eduled Consultant",
+  appleWebApp: {
+    capable: true,
+    statusBarStyle: "black-translucent",
+    title: "Eduled Consultant",
+  },
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "any" },

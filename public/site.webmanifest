@@ -1,16 +1,23 @@
 {
-  "name": "Eduled Consultant",
+  "id": "/",
+  "name": "Eduled Consultant — Educational Strategy & Advisory",
   "short_name": "Eduled",
+  "description": "Educational strategy, custom LET curricula, 21st-century teacher facilitation, and admin booking portal.",
+  "start_url": "/admin",
+  "scope": "/",
+  "orientation": "portrait-primary",
   "icons": [
     {
       "src": "/android-chrome-192x192.png",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any maskable"
     },
     {
       "src": "/android-chrome-512x512.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any maskable"
     }
   ],
   "theme_color": "#0F172A",

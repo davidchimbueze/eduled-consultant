@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { getAdminSession } from "@/lib/auth";
 import { getSql } from "@/lib/db";
+import { sendBookingPushNotifications } from "@/lib/push";
 
 interface BookingPayload {
   schoolName?: string;
@@ -109,6 +110,17 @@ export async function POST(request: NextRequest) {
     `;
 
     const row = inserted[0];
+
+    try {
+      await sendBookingPushNotifications({
+        referenceId: String(row.reference_id),
+        schoolName: String(row.school_name),
+        leaderName: String(row.leader_name),
+        phone: String(row.phone),
+      });
+    } catch (pushErr) {
+      console.error("Booking push notification failed:", pushErr);
+    }
 
     return NextResponse.json(
       {

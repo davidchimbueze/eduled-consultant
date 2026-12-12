@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useMemo, useState } from "react";
+import { PushNotificationBanner } from "./PushNotificationBanner";
 
 export interface BookingRecord {
   id: number;
@@ -314,6 +315,9 @@ export function AdminDashboard({
             </button>
           </div>
         </div>
+
+        {/* Push Notification Controls */}
+        <PushNotificationBanner />
 
         {/* Summary Metrics */}
         <section className="grid grid-cols-2 lg:grid-cols-4 gap-4">
