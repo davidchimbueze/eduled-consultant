@@ -80,7 +80,7 @@ export async function GET(
     doc.title,
     doc.subtitle,
     [...doc.sections],
-    "Eduled Consultant | inquiries@eduledconsultant.org | +234 815 075 7738 | Delta State, Nigeria"
+    "Eduled Consultant | awephoto11@gmail.com | +234 815 075 7738 | Delta State, Nigeria"
   );
 
   return new NextResponse(Buffer.from(pdfBytes), {

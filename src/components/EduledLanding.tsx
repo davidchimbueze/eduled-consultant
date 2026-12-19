@@ -479,10 +479,10 @@ export function EduledLanding() {
               <ul className="space-y-2 font-sans text-[13px] text-slate-200">
                 <li>
                   <a
-                    href="mailto:inquiries@eduledconsultant.org"
+                    href="mailto:awephoto11@gmail.com"
                     className="hover:text-white"
                   >
-                    inquiries@eduledconsultant.org
+                    awephoto11@gmail.com
                   </a>
                 </li>
                 <li>

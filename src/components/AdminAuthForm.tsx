@@ -124,7 +124,7 @@ export function AdminAuthForm({ mode }: AdminAuthFormProps) {
                 autoComplete="email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                placeholder="admin@eduledconsultant.org"
+                placeholder="awephoto11@gmail.com"
                 className="h-11 w-full rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 font-sans text-sm text-[#0F172A] placeholder:text-[#94A3B8] focus:border-[#0F172A] focus:bg-white focus:outline-none"
               />
             </div>
