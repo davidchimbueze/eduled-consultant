@@ -142,12 +142,12 @@ export function EduledLanding() {
             <div className="lg:col-span-5 flex flex-col gap-3.5">
               <div className="relative h-[400px] sm:h-[480px] w-full overflow-hidden rounded-xl border border-[#E5E0D5] bg-white shadow-sm">
                 <Image
-                  src="/images/hero-founder.png"
+                  src="/images/hero-founder.jpg"
                   alt="Awe Ebenezer Oluwatoba — Lead Consultant at Eduled Consultant"
                   fill
                   priority
                   sizes="(max-width: 1024px) 100vw, 456px"
-                  className="object-cover object-top"
+                  className="object-cover object-[50%_22%]"
                 />
               </div>
               <div className="rounded-xl border border-[#E5E0D5] bg-white p-4 sm:px-5 sm:py-4">
@@ -308,11 +308,11 @@ export function EduledLanding() {
             <div className="lg:col-span-5 flex flex-col gap-3.5">
               <div className="relative h-[400px] sm:h-[480px] w-full overflow-hidden rounded-xl border border-[#E5E0D5] bg-white shadow-sm">
                 <Image
-                  src="/images/founder-regalia.png"
-                  alt="Awe Ebenezer Oluwatoba facilitating graduation and leadership ceremony"
+                  src="/images/founder-summit.jpg"
+                  alt="Awe Ebenezer facilitating at the Leadership & Entrepreneurship Summit"
                   fill
                   sizes="(max-width: 1024px) 100vw, 440px"
-                  className="object-cover object-top"
+                  className="object-cover object-[50%_28%]"
                 />
               </div>
               <div className="rounded-xl border border-[#E5E0D5] bg-white p-4 sm:px-5 sm:py-4">
